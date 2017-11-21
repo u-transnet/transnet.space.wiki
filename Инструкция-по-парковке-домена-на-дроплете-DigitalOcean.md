@@ -18,8 +18,7 @@
   $ sudo apt-get update
   $ sudo apt-get install nginx
   ```
-5. Настраиваем конфигурационный файл Nginx.
-  Переходим в директорию:
+5. Настраиваем конфигурационный файл Nginx перейдя в директорию:
   ```
   $ cd /etc/nginx/sites-enabled
   ```
@@ -61,3 +60,7 @@
   $ nginx -s reload
   ```
 8. Проверяем в браузере результат перейдя по адресу https://transnet.space.
+
+*** 
+### Полезные ссылки:
+1. [Документация Nginx на русском](https://nginx.ru/ru/docs/)
