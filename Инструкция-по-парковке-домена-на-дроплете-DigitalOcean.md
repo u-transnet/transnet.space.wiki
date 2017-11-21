@@ -25,7 +25,8 @@
   ```
   $ vim transnet.tech
   ```
-  И прописываем в нем настройки сервера:
+  Генерируем ssl сертификат по [инструкции](https://www.dropbox.com/s/2mq4ahzcdfmdk9a/1.png?dl=0) и прописываем 
+  настройки в файле сервера:
   ```
   server {
     root         /home/Dmitry/websites/transnet.space;
@@ -44,4 +45,17 @@
     }
   }
   ```
-
+6. Проверяем валидность конфигурационного файла Nginx:
+  ```
+  $ sudo nginx -t
+  ```
+  На выходе должны получить сообщение если все правильно сделали:
+  ```
+  nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+  nginx: configuration file /etc/nginx/nginx.conf test is successful
+  ```
+7. Перезапускаем Nginx чтобы перечитать изменения в конфигурационном файле:
+  ```
+  $ nginx -s reload
+  ```
+8. Проверяем в браузере результат перейдя по адресу https://transnet.space.
