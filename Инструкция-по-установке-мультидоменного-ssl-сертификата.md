@@ -57,4 +57,5 @@
 ***
 
 #### Полезные ссылки:
-[Создание запроса на сертификат (CSR)](https://hosting.nic.ru/support/ssl_csr_file.shtml)
+* [Создание запроса на сертификат (CSR)](https://hosting.nic.ru/support/ssl_csr_file.shtml)
+* [SSL Pem pass phrase](http://initio.ru/post/8728987654/ssl)
