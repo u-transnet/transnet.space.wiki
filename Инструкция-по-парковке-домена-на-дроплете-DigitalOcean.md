@@ -5,7 +5,9 @@
    ns2.digitalocean.com 
    ns3.digitalocean.com
    ```  
-3. Заходим в учетку DigitalOcean и создаем новую DNS запись transnet.space выбрав необходимый IP дроплета, должно получиться как на [картинке](https://www.dropbox.com/s/2mq4ahzcdfmdk9a/1.png?dl=0). Ждем обновления доменных адресов на публичных доменных серверах.
+3. Заходим в учетку DigitalOcean и создаем новую DNS запись transnet.space выбрав необходимый IP дроплета, должно 
+   получиться как на [картинке](https://www.dropbox.com/s/2mq4ahzcdfmdk9a/1.png?dl=0). Ждем обновления доменных 
+   адресов на публичных доменных серверах.
 5. Загружаем исходники сайта на дроплет.
   ```
   rsync -r [your_local_path_site_folder] [your_user_name_in_droplet]@[droplet_ip]:/[droplet_site_path]
